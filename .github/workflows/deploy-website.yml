@@ -3,8 +3,6 @@ name: Deploy Atlas IDE website
 on:
   push:
     branches: [main]
-    paths:
-      - '.github/workflows/deploy-website.yml'
   workflow_dispatch:
 
 permissions:
